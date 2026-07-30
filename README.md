@@ -79,10 +79,10 @@ Full contest history on my profiles: [Code4rena](https://code4rena.com/@EVDoc) �
 
 ## 🐛 Bug Bounty
 
-| Protocol | Platform | Category | High | Med | Low |
-|----------|----------|----------|:----:|:---:|:---:|
-| Midas | <img src="favicons/cantina.ico" alt="Cantina" width="16" height="16"/> Cantina | RWA | — | — | 1 |
-| Hyperbridge | <img src="favicons/hackenproof.png" alt="HackenProof" width="16" height="16"/> HackenProof | Cross-chain | — | — | 3 |
+| Protocol | Platform | Category | Date | High | Med | Low |
+|----------|----------|----------|------|:----:|:---:|:---:|
+| Midas | <img src="favicons/cantina.ico" alt="Cantina" width="16" height="16"/> Cantina | RWA | Jul 2026 | — | — | 1 |
+| Hyperbridge | <img src="favicons/hackenproof.png" alt="HackenProof" width="16" height="16"/> HackenProof | Cross-chain | Jul 2026 | — | — | 3 |
 
 ---
 
