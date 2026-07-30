@@ -82,7 +82,7 @@ Full contest history on my profiles: [Code4rena](https://code4rena.com/@EVDoc) �
 | Protocol | Platform | Category | Date | High | Med | Low |
 |----------|----------|----------|------|:----:|:---:|:---:|
 | Midas | <img src="favicons/cantina.ico" alt="Cantina" width="16" height="16"/> Cantina | RWA | Jul 2026 | — | — | 1 |
-| Hyperbridge | <img src="favicons/hackenproof.png" alt="HackenProof" width="16" height="16"/> HackenProof | Cross-chain | Jul 2026 | — | — | 3 |
+| Hyperbridge | <img src="favicons/hackenproof.png" alt="HackenProof" width="16" height="16"/> HackenProof | Cross-chain | Jun 2026 | — | — | 3 |
 
 ---
 
