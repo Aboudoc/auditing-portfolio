@@ -25,12 +25,12 @@ Alongside contests, I deliver **private audits** — six to date, including a jo
 ## 📊 Track Record
 
 - **22 audits** — 16 competitive contests (2 ongoing) + 6 private audits — plus bug-bounty findings
-- **150+ findings** — 14 Critical · 27 High · 61 Medium · 52 Low/QA
+- **150+ findings** — 14 Critical · 27 High · 61 Medium · 53 Low/QA
 - **11 top-10 finishes** — Telcoin Network (**9/687**) · Octant v2 (**10/609**) · Mezo (**10/475**) · Silo v2 (**10/416**) · Monad (**top 10**) · +6 more
 - **Beyond the EVM** — findings on an L1 node (Monad), LayerZero's Stellar endpoint and Hyperbridge (cross-chain)
-- **Technical writing** — 3-part Liquity V2 deep-dive (stablecoin/CDP) · multi-agent AI code-review pipeline on the [HackenProof blog](https://hackenproof.com/blog/build-a-multi-agent-ai-code-review-pipeline)
+- **Technical writing** — 3-part Liquity V2 deep-dive (stablecoin/CDP) · two HackenProof blog articles — [multi-agent AI code-review pipeline](https://hackenproof.com/blog/build-a-multi-agent-ai-code-review-pipeline) · [Web2 bugs hiding in Web3](https://hackenproof.com/blog/web2-bugs-web3-smart-contract-security)
 - **Tooling** — 5 private AI-assisted audit pipelines built and used across the work above (see Audit Tooling below)
-- **Verticals** — L1 Blockchain · Cross-chain Messaging · DEX · Perpetuals · Stablecoin · Vault Infra · Marketplace · Options AMM · Staking · Grants · Bonding Curves · Lending · Liquidity · Escrow · Casino · Prediction Market
+- **Verticals** — L1 Blockchain · Cross-chain Messaging · DEX · Perpetuals · Stablecoin · RWA · Vault Infra · Marketplace · Options AMM · Staking · Grants · Bonding Curves · Lending · Liquidity · Escrow · Casino · Prediction Market
 
 ---
 
@@ -81,6 +81,7 @@ Full contest history on my profiles: [Code4rena](https://code4rena.com/@EVDoc) �
 
 | Protocol | Platform | Category | High | Med | Low |
 |----------|----------|----------|:----:|:---:|:---:|
+| Midas | <img src="favicons/cantina.ico" alt="Cantina" width="16" height="16"/> Cantina | RWA | — | — | 1 |
 | Hyperbridge | <img src="favicons/hackenproof.png" alt="HackenProof" width="16" height="16"/> HackenProof | Cross-chain | — | — | 3 |
 
 ---
