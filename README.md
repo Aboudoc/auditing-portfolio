@@ -24,7 +24,7 @@ Alongside contests, I deliver **private audits** — six to date, including a jo
 
 ## 📊 Track Record
 
-- **22 audits** — 16 competitive contests (2 ongoing) + 6 private audits — plus bug-bounty findings
+- **24 audits** — 18 competitive contests + 6 private audits — plus bug-bounty findings
 - **150+ findings** — 14 Critical · 27 High · 61 Medium · 53 Low/QA
 - **11 top-10 finishes** — Telcoin Network (**9/687**) · Octant v2 (**10/609**) · Mezo (**10/475**) · Silo v2 (**10/416**) · Monad (**top 10**) · +6 more
 - **Beyond the EVM** — findings on an L1 node (Monad), LayerZero's Stellar endpoint and Hyperbridge (cross-chain)
