@@ -54,8 +54,8 @@ Best ranked finishes (5 of 11 top-10s shown):
 
 | Contest | Platform | Category | Date | Crit | High | Med | Low/QA | Report |
 |---------|----------|----------|------|:----:|:----:|:---:|:------:|--------|
-| 0xMarkets 🟡 | <img src="favicons/hackenproof.png" alt="HackenProof" width="16" height="16"/> HackenProof | Perpetuals | Jun 2026 | — | 2 | 1 | — | *pending* |
-| TipRun 🟡 | <img src="favicons/hackenproof.png" alt="HackenProof" width="16" height="16"/> HackenProof | Prediction Market | Jun 2026 | 1 | — | — | — | *pending* |
+| 0xMarkets  | <img src="favicons/hackenproof.png" alt="HackenProof" width="16" height="16"/> HackenProof | Perpetuals | Jun 2026 | — | 2 | 1 | — | *pending* |
+| TipRun  | <img src="favicons/hackenproof.png" alt="HackenProof" width="16" height="16"/> HackenProof | Prediction Market | Jun 2026 | 1 | — | — | — | *pending* |
 | LayerZero - Stellar Endpoint | <img src="favicons/code4rena.png" alt="Code4rena" width="16" height="16"/> Code4rena | Cross-chain | Apr 2026 | — | — | — | 1 | [Report](https://code4rena.com/reports/2026-04-layerzero-stellar-endpoint) |
 | Revert Finance - StableSwap Hooks | <img src="favicons/cantina.ico" alt="Cantina" width="16" height="16"/> Cantina | DeFi / Hooks | Apr 2026 | — | — | 2 | — | [Report](https://cantina.xyz/code/e55ee7b9-6c99-42f8-8338-39f3dd134ef3/overview) |
 | Megapot | <img src="favicons/code4rena.png" alt="Code4rena" width="16" height="16"/> Code4rena | Jackpot | Nov 2025 | — | — | 1 | 1 | [Report](https://code4rena.com/reports/2025-11-megapot) |
