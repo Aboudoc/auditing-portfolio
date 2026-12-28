@@ -2,7 +2,7 @@
 
 # EVDoc — Web3 Security Researcher
 
-**11 top-10 contest finishes · 150+ findings · 14 Critical / 27 High**
+**11 top-10 contest finishes · 150+ findings · 15 Critical / 30 High**
 
 [<img src="favicons/code4rena.png" alt="Code4rena" width="16" height="16"/> Code4rena](https://code4rena.com/@EVDoc) · [<img src="favicons/cantina.ico" alt="Cantina" width="16" height="16"/> Cantina](https://cantina.xyz/u/EVDoc) · [<img src="favicons/hackenproof.png" alt="HackenProof" width="16" height="16"/> HackenProof](https://hackenproof.com/hackers/EVDoc) · [𝕏 @AboutikaR](https://x.com/AboutikaR)
 
@@ -12,7 +12,7 @@
 
 ## 🧑‍💻 About Me
 
-I'm **EVDoc**, an independent security researcher specialized in smart-contract audits. Since late 2023 I've competed on [Code4rena](https://code4rena.com), [Cantina](https://cantina.xyz) and [HackenProof](https://hackenproof.com) — finishing **top-10 in 11 of my 14 concluded contests**, including in fields of **400–700 researchers**.
+I'm **EVDoc**, an independent security researcher specialized in smart-contract audits. Since late 2023 I've competed on [Code4rena](https://code4rena.com), [Cantina](https://cantina.xyz) and [HackenProof](https://hackenproof.com) — with **11 top-10 finishes**, including in fields of **400–700 researchers**.
 
 Before Web3, I was **Chief Market Analyst at XTB France** (Paris). That financial-markets background is an edge on the protocols I audit most — perpetuals, order books, lending, stablecoins — where the highest-impact bugs sit in the economic mechanics, not just the code.
 
@@ -25,7 +25,7 @@ Alongside contests, I deliver **private audits** — six to date, including a jo
 ## 📊 Track Record
 
 - **24 audits** — 18 competitive contests + 6 private audits — plus bug-bounty findings
-- **150+ findings** — 14 Critical · 27 High · 61 Medium · 53 Low/QA
+- **150+ findings** — 15 Critical · 30 High · 63 Medium · 53 Low/QA
 - **11 top-10 finishes** — Telcoin Network (**9/687**) · Octant v2 (**10/609**) · Mezo (**10/475**) · Silo v2 (**10/416**) · Monad (**top 10**) · +6 more
 - **Beyond the EVM** — findings on an L1 node (Monad), LayerZero's Stellar endpoint and Hyperbridge (cross-chain)
 - **Technical writing** — 3-part Liquity V2 deep-dive (stablecoin/CDP) · two HackenProof blog articles — [multi-agent AI code-review pipeline](https://hackenproof.com/blog/build-a-multi-agent-ai-code-review-pipeline) · [Web2 bugs hiding in Web3](https://hackenproof.com/blog/web2-bugs-web3-smart-contract-security)
@@ -54,8 +54,8 @@ Best ranked finishes (5 of 11 top-10s shown):
 
 | Contest | Platform | Category | Date | Crit | High | Med | Low/QA | Report |
 |---------|----------|----------|------|:----:|:----:|:---:|:------:|--------|
-| 0xMarkets  | <img src="favicons/hackenproof.png" alt="HackenProof" width="16" height="16"/> HackenProof | Perpetuals | Jun 2026 | — | 2 | 1 | — | *pending* |
-| TipRun  | <img src="favicons/hackenproof.png" alt="HackenProof" width="16" height="16"/> HackenProof | Prediction Market | Jun 2026 | 1 | — | — | — | *pending* |
+| 0xMarkets | <img src="favicons/hackenproof.png" alt="HackenProof" width="16" height="16"/> HackenProof | Perpetuals | Jun 2026 | — | 3 | 2 | — | [Contest](https://hackenproof.com/audit-programs/0xmarkets-audit-contest) |
+| TipRun | <img src="favicons/hackenproof.png" alt="HackenProof" width="16" height="16"/> HackenProof | Prediction Market | Jun 2026 | 1 | — | — | — | [Case study](https://hackenproof.com/case-studies/tiprun) |
 | LayerZero - Stellar Endpoint | <img src="favicons/code4rena.png" alt="Code4rena" width="16" height="16"/> Code4rena | Cross-chain | Apr 2026 | — | — | — | 1 | [Report](https://code4rena.com/reports/2026-04-layerzero-stellar-endpoint) |
 | Revert Finance - StableSwap Hooks | <img src="favicons/cantina.ico" alt="Cantina" width="16" height="16"/> Cantina | DeFi / Hooks | Apr 2026 | — | — | 2 | — | [Report](https://cantina.xyz/code/e55ee7b9-6c99-42f8-8338-39f3dd134ef3/overview) |
 | Megapot | <img src="favicons/code4rena.png" alt="Code4rena" width="16" height="16"/> Code4rena | Jackpot | Nov 2025 | — | — | 1 | 1 | [Report](https://code4rena.com/reports/2025-11-megapot) |
@@ -70,8 +70,6 @@ Best ranked finishes (5 of 11 top-10s shown):
 | Silo v2 | <img src="favicons/cantina.ico" alt="Cantina" width="16" height="16"/> Cantina | Lending | Jan 2025 | — | — | 1 | — | [Report](https://cantina.xyz/code/18f1e37b-9ac2-4ba9-b32e-50344500c1a7/overview/leaderboard) |
 | Size | <img src="favicons/code4rena.png" alt="Code4rena" width="16" height="16"/> Code4rena | DeFi | Jun 2024 | — | 1 | 1 | — | [Report](https://code4rena.com/reports/2024-06-size) |
 | Ethereum Credit Guild | <img src="favicons/code4rena.png" alt="Code4rena" width="16" height="16"/> Code4rena | DeFi | Dec 2023 | — | 1 | — | — | [Report](https://code4rena.com/reports/2023-12-ethereumcreditguild) |
-
-🟡 *Ongoing — findings triaged and validated by the platform, awaiting final resolution; not yet counted in the totals above.*
 
 Full contest history on my profiles: [Code4rena](https://code4rena.com/@EVDoc) · [Cantina](https://cantina.xyz/u/EVDoc) · [HackenProof](https://hackenproof.com/hackers/EVDoc)
 
