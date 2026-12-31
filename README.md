@@ -18,8 +18,6 @@ Before Web3, I was **Chief Market Analyst at XTB France** (Paris). That financia
 
 Alongside contests, I deliver **private audits** — six to date, including a joint engagement with [Guardian Audits](https://github.com/GuardianAudits) on Parifi — and hunt on bug-bounty programs.
 
-> 📫 **Open to** private audits, contest collaborations and security-researcher roles — DM me (EVDoc): [@AboutikaR](https://x.com/AboutikaR)
-
 ---
 
 ## 📊 Track Record
